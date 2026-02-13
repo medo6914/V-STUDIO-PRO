@@ -1,0 +1,8 @@
+{
+  "name": "AI Story Animator",
+  "description": "An end-to-end professional AI video production tool that transforms scripts and character images into cinematic animated stories.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
